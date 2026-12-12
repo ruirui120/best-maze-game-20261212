@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Verdigris Vault — The Cartographer's Descent</title>
+  <link rel="icon" href="data:,">
+  <style>
+    * { box-sizing: border-box; }
+    html, body { height: 100%; margin: 0; background: #073b39; overflow: hidden; }
+    body { display: grid; place-items: center; }
+    canvas { display: block; width: min(100vw, 177.77778vh); height: auto; user-select: none; }
+  </style>
+</head>
+<body>
+  <canvas id="vault" width="1280" height="720" aria-label="Verdigris Vault. Choose a difficulty with 1 to 3 and press Enter. Find three sigils and reach the exit. Use WASD, arrows or click a path. Press P for help."></canvas>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
